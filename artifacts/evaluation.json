@@ -1,0 +1,115 @@
+{
+  "slice_metrics": {
+    "all": {
+      "n": 5220,
+      "mae_min": 1.813731827452237,
+      "rmse_min": 2.4173516478235753,
+      "p90_pinball": 0.4047914486249464,
+      "upper_coverage": 0.8810344827586207,
+      "mean_upper_min": 6.797795769650019,
+      "mean_upper_width_min": 3.3838801838078774
+    },
+    "rain_gt_0.55": {
+      "n": 764,
+      "mae_min": 2.274153215475476,
+      "rmse_min": 2.928800291872185,
+      "p90_pinball": 0.5106413511006065,
+      "upper_coverage": 0.8795811518324608,
+      "mean_upper_min": 8.926814949319585,
+      "mean_upper_width_min": 4.1030399688240875
+    },
+    "traffic_gt_0.65": {
+      "n": 627,
+      "mae_min": 2.4371094333478287,
+      "rmse_min": 3.101865619073793,
+      "p90_pinball": 0.5242485025361087,
+      "upper_coverage": 0.8851674641148325,
+      "mean_upper_min": 10.950786781690681,
+      "mean_upper_width_min": 4.451046784759302
+    },
+    "event": {
+      "n": 351,
+      "mae_min": 2.062828128227605,
+      "rmse_min": 2.7433759299715605,
+      "p90_pinball": 0.4829809199543947,
+      "upper_coverage": 0.8091168091168092,
+      "mean_upper_min": 8.723722125634678,
+      "mean_upper_width_min": 3.4472554902630557
+    },
+    "bus_priority": {
+      "n": 2463,
+      "mae_min": 1.6671107612636227,
+      "rmse_min": 2.2675113619142806,
+      "p90_pinball": 0.3940343145640146,
+      "upper_coverage": 0.9118960617133577,
+      "mean_upper_min": 5.999117192287275,
+      "mean_upper_width_min": 3.42036442847714
+    },
+    "no_priority": {
+      "n": 2757,
+      "mae_min": 1.9447175677578432,
+      "rmse_min": 2.543759535696701,
+      "p90_pinball": 0.41440146719298226,
+      "upper_coverage": 0.8534639100471527,
+      "mean_upper_min": 7.511305140721632,
+      "mean_upper_width_min": 3.351286533238275
+    }
+  },
+  "retrieval_examples": [
+    {
+      "query": "heavy rain slippery weather",
+      "expected": "P01",
+      "retrieved": [
+        "P01",
+        "P06"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "query": "stadium event disruption",
+      "expected": "P04",
+      "retrieved": [
+        "P04"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "query": "transfers interchange waiting",
+      "expected": "P03",
+      "retrieved": [
+        "P03"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "query": "upper estimate uncertainty",
+      "expected": "P05",
+      "retrieved": [
+        "P05",
+        "P01"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "query": "peak traffic congestion",
+      "expected": "P02",
+      "retrieved": [
+        "P02",
+        "P06",
+        "P04"
+      ],
+      "hit_at_3": true
+    },
+    {
+      "query": "clear weekend off peak",
+      "expected": "P06",
+      "retrieved": [
+        "P06",
+        "P02"
+      ],
+      "hit_at_3": true
+    }
+  ],
+  "retrieval_hit_at_3": 1.0,
+  "note": "Small hand-authored retrieval smoke benchmark, not independent real-world RAG evaluation. LLM semantic quality not measured."
+}

@@ -1,0 +1,59 @@
+{
+  "data": "synthetic, seeded 42; fictional city",
+  "rows": 34800,
+  "train_rows": 24360,
+  "calibration_rows": 5220,
+  "test_rows": 5220,
+  "split_days": {
+    "train": [
+      0,
+      167
+    ],
+    "calibration": [
+      168,
+      203
+    ],
+    "test": [
+      204,
+      239
+    ]
+  },
+  "baseline": {
+    "mae_min": 2.0268849900600996,
+    "rmse_min": 2.7953667029563563,
+    "p90_pinball": 0.5390517500667591,
+    "upper_coverage": 0.828544061302682,
+    "mean_upper_min": 6.512521585489435,
+    "mean_upper_width_min": 3.3497148115484503
+  },
+  "ml_uncalibrated": {
+    "mae_min": 1.813731827452237,
+    "rmse_min": 2.4173516478235753,
+    "p90_pinball": 0.4522069304947407,
+    "upper_coverage": 0.7875478927203066,
+    "mean_upper_min": 6.057739936943074,
+    "mean_upper_width_min": 2.643824351100932
+  },
+  "ml_calibrated": {
+    "mae_min": 1.813731827452237,
+    "rmse_min": 2.4173516478235753,
+    "p90_pinball": 0.4047914486249464,
+    "upper_coverage": 0.8810344827586207,
+    "mean_upper_min": 6.797795769650019,
+    "mean_upper_width_min": 3.3838801838078774
+  },
+  "calibration_offset_min": 0.7400558327069455,
+  "train_seconds": 2.99,
+  "features": [
+    "km",
+    "scheduled_min",
+    "priority",
+    "hour",
+    "weekday",
+    "rain",
+    "traffic",
+    "event"
+  ],
+  "seed": 42,
+  "caveat": "Synthetic, temporally shifted data. Marginal segment test coverage is measured; no guarantee for future drift or whole routes."
+}
