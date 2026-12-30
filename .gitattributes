@@ -1,0 +1,4 @@
+# Count source code separately from HTML demos and dashboards.
+*.html linguist-detectable=false
+# Keep notebooks available outside the source language breakdown.
+*.ipynb linguist-detectable=false
